@@ -1,0 +1,48 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fffbf2; /* Changed to a warmer cream color for Desi feel */
+}
+
+
+.hero-section {
+    
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=1600&q=80');
+    background-size: cover;
+    background-position: center;
+    height: 450px;
+}
+
+
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+
+.card {
+    transition: transform 0.3s ease;
+    border: none;
+    border-radius: 10px;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+}
+
+/* Filter Buttons */
+.filter-btn {
+    border-radius: 20px;
+    padding: 8px 20px;
+}
+
+.filter-btn.active {
+    background-color: #d35400;
+    border-color: #d35400;
+    color: white;
+}
+
+.filter-btn:hover {
+    background-color: #e67e22;
+    border-color: #e67e22;
+    color: white;
+}

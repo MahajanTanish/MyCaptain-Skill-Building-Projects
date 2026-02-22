@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desi Dera - Authentic Indian Veg</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">Desi Dera</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section text-center text-white d-flex align-items-center justify-content-center">
+        <div class="container">
+            <h1 class="display-3 fw-bold">Welcome to Desi Dera</h1>
+            <p class="lead">Pure Vegetarian. Pure Desi Taste.</p>
+            <a href="#menu" class="btn btn-warning btn-lg mt-3">Order Now</a>
+        </div>
+    </header>
+
+    <div class="container my-5" id="menu">
+        <div class="text-center mb-5">
+            <h2>Our Menu</h2>
+            <hr class="w-25 mx-auto text-warning menu-divider">
+        </div>
+
+        <div class="d-flex justify-content-center mb-4 flex-wrap gap-2">
+            <button class="btn btn-outline-dark filter-btn active" data-filter="all">All</button>
+            <button class="btn btn-outline-dark filter-btn" data-filter="starters">Starters</button>
+            <button class="btn btn-outline-dark filter-btn" data-filter="main-course">Main Course</button>
+            <button class="btn btn-outline-dark filter-btn" data-filter="desserts">Desserts</button>
+            <button class="btn btn-outline-dark filter-btn" data-filter="beverages">Beverages</button>
+        </div>
+
+        <div class="row g-4" id="menu-container">
+            
+            <div class="col-md-6 col-lg-4 menu-item" data-category="starters">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Paneer Tikka">
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <h5 class="card-title mb-0">Paneer Tikka</h5>
+                            <span class="badge bg-warning text-dark">₹280</span>
+                        </div>
+                        <p class="card-text text-muted">Chunks of paneer marinated in spices and grilled in a tandoor.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 menu-item" data-category="starters">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Samosa">
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <h5 class="card-title mb-0">Aloo Samosa (2 pcs)</h5>
+                            <span class="badge bg-warning text-dark">₹50</span>
+                        </div>
+                        <p class="card-text text-muted">Crispy pastry filled with spiced potatoes and peas.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 menu-item" data-category="main-course">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Dal Makhani">
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <h5 class="card-title mb-0">Dal Makhani</h5>
+                            <span class="badge bg-warning text-dark">₹320</span>
+                        </div>
+                        <p class="card-text text-muted">Creamy black lentils cooked overnight with butter and cream.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 menu-item" data-category="main-course">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Shahi Paneer">
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <h5 class="card-title mb-0">Shahi Paneer</h5>
+                            <span class="badge bg-warning text-dark">₹350</span>
+                        </div>
+                        <p class="card-text text-muted">Cottage cheese cubes in a rich, creamy tomato and cashew gravy.</p>
+                    </div>
+                </div>
+            </div>
+
+             <div class="col-md-6 col-lg-4 menu-item" data-category="main-course">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Veg Biryani">
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <h5 class="card-title mb-0">Hyderabadi Veg Biryani</h5>
+                            <span class="badge bg-warning text-dark">₹290</span>
+                        </div>
+                        <p class="card-text text-muted">Basmati rice cooked with mixed vegetables and aromatic spices.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 menu-item" data-category="desserts">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1593701478530-bfde98be4331?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Gulab Jamun">
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <h5 class="card-title mb-0">Gulab Jamun (2 pcs)</h5>
+                            <span class="badge bg-warning text-dark">₹80</span>
+                        </div>
+                        <p class="card-text text-muted">Soft berry-sized balls made of milk solids, soaked in rose sugar syrup.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 menu-item" data-category="beverages">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1619052569734-58a4362dc840?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Chai">
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <h5 class="card-title mb-0">Masala Chai</h5>
+                            <span class="badge bg-warning text-dark">₹20</span>
+                        </div>
+                        <p class="card-text text-muted">Strong tea brewed with ginger, cardamom, and milk.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 menu-item" data-category="beverages">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1559842525-d017b3bc36bb?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Lassi">
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <h5 class="card-title mb-0">Sweet Lassi</h5>
+                            <span class="badge bg-warning text-dark">₹50</span>
+                        </div>
+                        <p class="card-text text-muted">Thick, frothy yogurt drink topped with malai.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

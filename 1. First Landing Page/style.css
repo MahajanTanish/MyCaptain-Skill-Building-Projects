@@ -1,0 +1,61 @@
+:root {
+    --brand-color: #ff5722;
+    --dark-bg: #212529;
+    --light-bg: #f8f9fa;
+}
+
+body {
+    padding-top: 56px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.text-brand {
+    color: var(--brand-color) !important;
+}
+
+.btn-brand {
+    background-color: var(--brand-color);
+    color: white;
+    border: none;
+    transition: all 0.3s;
+}
+
+.btn-brand:hover {
+    background-color: #e64a19;
+    color: white;
+    transform: scale(1.05);
+}
+
+.hero-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.5)), 
+                url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1920&q=80'); 
+    background-size: cover;
+    background-position: center;
+    height: 85vh;
+}
+
+.bg-light-gray {
+    background-color: #f4f4f4;
+}
+
+.bg-brand {
+    background-color: var(--brand-color);
+}
+
+.shadow-hover {
+    transition: transform 0.3s, box-shadow 0.3s;
+    border-radius: 12px;
+}
+
+.shadow-hover:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 1rem 3rem rgba(0,0,0,0.175) !important;
+}
+
+.icon-box {
+    font-size: 3rem;
+}
+
+.carousel-item {
+    padding: 20px;
+}
